@@ -2,17 +2,10 @@
 
 ## Project info
 
-**URL**: https://lovable.dev/projects/c6d458fe-6166-4f8a-a6ec-d38cf32cf274
+*
 
 ## How can I edit this code?
 
-There are several ways of editing your application.
-
-**Use Lovable**
-
-Simply visit the [Lovable Project](https://lovable.dev/projects/c6d458fe-6166-4f8a-a6ec-d38cf32cf274) and start prompting.
-
-Changes made via Lovable will be committed automatically to this repo.
 
 **Use your preferred IDE**
 
